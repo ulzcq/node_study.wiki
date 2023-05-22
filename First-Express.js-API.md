@@ -11,8 +11,7 @@ nodemon --save dev //옵션 뭐지?
 - package.json의 dependency에 모듈을 추가
 - npm5부터는 디폴트로 적용됨
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/15827269-e6b3-4822-a927-e0f144b14f98/Untitled.png)
-
+![image](https://github.com/ulzcq/node_study/assets/43891587/a9a0aabc-24bf-4285-bf7c-20f2e0a7d3ab)
 ```json
 "scripts": {
     "watch" : "nodemon app.js",
@@ -21,4 +20,4 @@ nodemon --save dev //옵션 뭐지?
 
 package.json에 추가
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/f4ef2f9f-d788-4e14-a575-0c397bba5ec2/Untitled.png)
+![image](https://github.com/ulzcq/node_study/assets/43891587/6ebadf25-7dfd-44ef-9672-cc70b9bd87de)
